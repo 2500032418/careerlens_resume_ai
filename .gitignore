@@ -1,0 +1,25 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private uploaded resumes
+uploads_private/
+backend/uploads_private/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
